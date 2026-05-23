@@ -1,0 +1,79 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+ai/
+venv/
+.env/
+
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
+
+# JetBrains
+.idea/
+
+# Logs
+*.log
+
+# MLX / Model outputs
+adapters/
+checkpoints/
+
+# HuggingFace cache
+.cache/
+huggingface/
+hf_cache/
+
+# Ollama
+ollama_logs/
+
+# Data files
+data/*.tmp
+data/*.cache
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment variables
+.env
+.env.local
+
+# SQLite / vector DB
+*.db
+*.sqlite3
+chroma/
+
+# Node stuff (future frontend)
+node_modules/
+dist/
+build/
+
+# PDF uploads
+uploads/
+
+# Generated outputs
+outputs/
+results/
+
+# Temporary files
+tmp/
+temp/
+
+# Large model files
+*.safetensors
+*.bin
+*.gguf
+
+# FAISS indexes
+*.faiss
+*.index
+
+# OS junk
+Thumbs.db
